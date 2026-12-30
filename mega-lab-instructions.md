@@ -51,7 +51,7 @@
 
 9. Administratively disable all unused ports on Access and Distribution switches.
 
-## Part 3 – IPAddresses, Layer-3 EtherChannel, HSRP
+## Part 3 – IP Addresses, Layer-3 EtherChannel, HSRP
 
 1. Configure the following IP addresses on R1’s interfaces and enable them:
     - a. G0/0/0: DHCP client
@@ -190,39 +190,39 @@
 
 1. Configure the following DHCP pools on R1 to make it serve as the DHCP server for hosts in Offices A and B. Exclude the first ten usable host addresses of each pool; they must not be leased to DHCP clients.
     - a. Pool: A-Mgmt
-    - i. Subnet: 10.0.0.0/28
+        - i. Subnet: 10.0.0.0/28
         - ii. Default gateway: 10.0.0.1
         - iii. Domain name: jeremysitlab.com
         - iv. DNS server: 10.5.0.4 (SRV1)
-    - v. WLC: 10.0.0.7
+        - v. WLC: 10.0.0.7
     - b. Pool: A-PC
-    - i. Subnet: 10.1.0.0/24
+        - i. Subnet: 10.1.0.0/24
         - ii. Default gateway: 10.1.0.1
         - iii. Domain name: jeremysitlab.com
         - iv. DNS server: 10.5.0.4 (SRV1)
     - c. Pool: A-Phone
-    - i. Subnet: 10.2.0.0/24
+        - i. Subnet: 10.2.0.0/24
         - ii. Default gateway: 10.2.0.1
         - iii. Domain name: jeremysitlab.com
         - iv. DNS server: 10.5.0.4 (SRV1)
     - d. Pool: B-Mgmt
-    - i. Subnet: 10.0.0.16/28
+        - i. Subnet: 10.0.0.16/28
         - ii. Default gateway: 10.0.0.17
         - iii. Domain name: jeremysitlab.com
         - iv. DNS server: 10.5.0.4 (SRV1)
-    - v. WLC: 10.0.0.7
+        - v. WLC: 10.0.0.7
     - e. Pool: B-PC
-    - i. Subnet: 10.3.0.0/24
+        - i. Subnet: 10.3.0.0/24
         - ii. Default gateway: 10.3.0.1
         - iii. Domain name: jeremysitlab.com
         - iv. DNS server: 10.5.0.4 (SRV1)
     - f. Pool: B-Phone
-    - i. Subnet: 10.4.0.0/24
+        - i. Subnet: 10.4.0.0/24
         - ii. Default gateway: 10.4.0.1
         - iii. Domain name: jeremysitlab.com
         - iv. DNS server: 10.5.0.4 (SRV1)
     - g. Pool: Wi-Fi
-    - i. Subnet: 10.6.0.0/24
+        - i. Subnet: 10.6.0.0/24
         - ii. Default gateway: 10.6.0.1
         - iii. Domain name: jeremysitlab.com
         - iv. DNS server: 10.5.0.4 (SRV1)
@@ -272,11 +272,11 @@
         - ii. Office A Phones: 10.2.0.0/24
         - iii. Office B PCs: 10.3.0.0/24
         - iv. Office B Phones: 10.4.0.0/24
-    - v. Wi-Fi: 10.6.0.0/24
+        - v. Wi-Fi: 10.6.0.0/24
     - b. Define a range of inside global addresses called POOL1, specifying the range 203.0.113.200 to 203.0.113.207 with a /29 netmask.
     - c. Map ACL 2 to POOL1 and enable PAT. Confirm that hosts can access the Internet by pinging jeremysitlab.com.
     - d. Verify that Internet link failover works by disabling R1’s G0/0/0 interface and pinging again.
-    - i. You will need to remove and re-configure the OSPF default-information originate command for this to work. In real Cisco routers, you can configure the default-information originate always command that supports failover like this, but the command isn’t available in Packet Tracer.
+        - i. You will need to remove and re-configure the OSPF default-information originate command for this to work. In real Cisco routers, you can configure the default-information originate always command that supports failover like this, but the command isn’t available in Packet Tracer.
         - ii. Re-enable G0/0/0 (and remove and re-configure default-information originate once again).
 
 13. Disable CDP on all devices and enable LLDP instead.
