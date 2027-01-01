@@ -155,7 +155,6 @@ Infrastructure point-to-point links use /30 IPv4 subnets.
 | `README.md`                            | Project overview, topology, and implementation details.    |
 | `network-topology`                     | Network topology diagram.                                  |
 | `Configurations/`                      | Running configuration files for network devices.           |
-| `Verifications/`                       | CLI outputs verifying network configuration and operation. |
 | `CCNA-Enterprise-Network-Mega-Lab.pka` | Packet Tracer Activity file.                               |
 
 ## Lab Environment
